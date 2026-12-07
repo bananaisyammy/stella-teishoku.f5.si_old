@@ -1,10 +1,8 @@
 {
   "shop_enter_first": [
-    { "chara": "dialogOjisan.png", "text": "ここでは戦いに役立ついろんなものが購入できるぞ！" },
-    { "chara": "dialogOjisan.png", "text": "操作の基本は最初と同じ、右下で荷物の購入ができるぞ！" },
+    { "chara": "dialogOjisan.png", "text": "最初と同じ操作じゃが、ここでは右下で荷物の購入ができるぞ！" },
     { "chara": "dialogOjisan.png", "text": "買ったアイテムを荷造りして、再び戦いに挑むんじゃ！" },
-    { "chara": "dialogOjisan.png", "text": "鬼によっての相性もあるようじゃぞ。心して選ぶんじゃぞ" },
-    { "chara": "dialogObaasan.png", "text": "HP回復アイテムが売っていたらは常に2個ぐらいは持っておいたほうがいいかもしれないわね.." }
+    { "chara": "dialogOjisan.png", "text": "最初に買うのは「カート拡大」がオヌヌメじゃ。*600*\nアイテムを入れる隙間がないからのう" }
   ],
   "help_reject": [
     { "chara": "dialogOjisan.png", "text": "ドパガキにくれてやる説明はないのじゃ。出直してくるのじゃ。" },
@@ -22,6 +20,10 @@
     { "chara": "dialogObaasan.png", "text": "噂によれば、　きびだんごを大切にした者は万一倒れても蘇るそうよ！" },
     { "chara": "dialogOjisan.png", "text": "きびだんごを積めたら準備は完了じゃぞ！*300*右上の完了ボタンを押してついに出発じゃ！" },
     { "chara": "dialogObaasan.png", "text": "わたしたちが作った大切なきびだんご、落としちゃだめよ！絶対！！" }
+  ],
+  "kibidango_not_found": [
+    { "chara": "dialogObaasan.png", "text": "ｷ...*600*きびだんごは.*200*.*200*.*200*どこに行ったの??" },
+    { "chara": "dialogObaasan.png", "text": "き˝*300*び˝*300*だ˝*300*ん˝*300*ご˝*300*を˝*300*ど˝*300*こ˝*300*に˝*300*や˝*300*っ˝*300*た˝*300*の˝*300*よ˝*300*！˝*300*！" }
   ],
   "gameover_jigoku":[
     { "chara": "dialogObaasan.png", "text": "何かが地獄へ落ちたようだわ...（{seconds}秒）\n*600*ごめんなさい。*600*フィードバックを送ってくれると助かるわ。*600*ただし、*600*故˝*100*意˝*100*な”*100*ら˝*100*˝*100*許さ˝*100*な˝*100*い˝*100*わ˝*100*よ˝*100*??" }

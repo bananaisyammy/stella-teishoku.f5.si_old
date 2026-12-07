@@ -4,7 +4,10 @@
     "timeLimit": 450,
     "chunks": [
       {
-        "enemies": [],
+        "enemies": [{
+          "type": "takenoko",
+          "x": 1000
+        }],
         "events": [
           {
             "type": "dialog",
@@ -72,7 +75,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -89,7 +92,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -106,7 +109,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -123,7 +126,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -140,7 +143,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -157,7 +160,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -209,7 +212,7 @@
             "overrides": {
               "hp": 5,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -276,20 +279,10 @@
             "x": 1400
           },
           {
-            "type": "gunEnemy",
+            "type": "togeEnemy",
             "x": 1350,
             "overrides": {
-              "hp": 1,
-              "attack": {
-                "damage": 1,
-                "recoilScale": 0.001
-              },
-              "width": 41.25,
-              "height": 63.25,
-              "reward": {
-                "gold": 5,
-                "exp": 5
-              }
+              "hp": 5
             }
           },
           {
@@ -298,7 +291,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -311,7 +304,10 @@
           },
           {
             "type": "togeEnemy",
-            "x": 1700
+            "x": 1700,
+            "overrides": {
+              "hp": 5
+            }
           }
         ],
         "events": [
@@ -319,7 +315,7 @@
             "type": "dialog",
             "triggerX": 100,
             "chara": "dialogOjisan.png",
-            "text": "トゲ鬼を銃鬼が援護してくるぞ！厄介なトゲ鬼から倒すのがオヌヌメじゃ！"
+            "text": "トゲ鬼を銃鬼が援護してくるぞ！*600*ここらのトゲ鬼は体力が低いそうじゃが*600*銃鬼が壁になっていると倒しにくいのう..."
           }
         ]
       },
@@ -329,9 +325,6 @@
             "type": "togeEnemy",
             "x": 1400,
             "overrides": {
-              "attack": {
-                "damage": 3
-              }
             }
           },
           {
@@ -368,12 +361,8 @@
           },
           {
             "type": "gunEnemy",
-            "x": 1900,
-            "overrides": {
-              "attack": {
-                "damage": 1
-              }
-            }
+            "x": 1900
+
           }
         ],
         "events": [
@@ -391,9 +380,6 @@
             "type": "togeEnemy",
             "x": 1300,
             "overrides": {
-              "attack": {
-                "damage": 2
-              },
               "hp": 5
             }
           },
@@ -405,9 +391,6 @@
             "type": "gunEnemy",
             "x": 1900,
             "overrides": {
-              "attack": {
-                "damage": 2
-              },
               "hp": 5
             }
           },
@@ -478,7 +461,7 @@
             "x": 1100,
             "overrides": {
               "attack": {
-                "damage": 2
+                "damage": 15
               },
               "hp": 5
             }
@@ -489,7 +472,7 @@
             "overrides": {
               "hp": 5,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -510,24 +493,6 @@
           }
         ],
         "events": [
-          {
-            "type": "dialog",
-            "triggerX": 100,
-            "chara": "dialogOjisan.png",
-            "text": "何故かは知らんがトゲ鉄球の鬼を倒すとお金がガッポリじゃ。\n*600*鉄球が高くつくのかのう？"
-          },
-          {
-            "type": "dialog",
-            "triggerX": 125,
-            "chara": "dialogObaasan.png",
-            "text": "もらえるものはもらっておきましょう！帰りが楽しみだわ！"
-          },
-          {
-            "type": "dialog",
-            "triggerX": 135,
-            "chara": "dialogKibidango.png",
-            "text": "..."
-          }
         ]
       },
       {
@@ -538,12 +503,7 @@
           },
           {
             "type": "togeEnemy",
-            "x": 1600,
-            "overrides": {
-              "attack": {
-                "damage": 5
-              }
-            }
+            "x": 1600
           },
           {
             "type": "gunEnemy",
@@ -564,20 +524,7 @@
           },
           {
             "type": "gunEnemy",
-            "x": 1750,
-            "overrides": {
-              "hp": 1,
-              "attack": {
-                "damage": 2,
-                "recoilScale": 0.001
-              },
-              "width": 41.25,
-              "height": 63.25,
-              "reward": {
-                "gold": 5,
-                "exp": 5
-              }
-            }
+            "x": 1750
           },
           {
             "type": "togeEnemy",
@@ -594,7 +541,7 @@
             "x": 1100,
             "overrides": {
               "attack": {
-                "damage": 5,
+                "damage": 10,
                 "angle": 145
               }
             }
@@ -605,7 +552,7 @@
             "overrides": {
               "hp": 5,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
@@ -618,20 +565,7 @@
           },
           {
             "type": "gunEnemy",
-            "x": 1350,
-            "overrides": {
-              "hp": 1,
-              "attack": {
-                "damage": 2,
-                "recoilScale": 0.001
-              },
-              "width": 41.25,
-              "height": 63.25,
-              "reward": {
-                "gold": 5,
-                "exp": 5
-              }
-            }
+            "x": 1350
           },
           {
             "type": "gunEnemy",
@@ -660,7 +594,7 @@
             "overrides": {
               "hp": 1,
               "attack": {
-                "damage": 1,
+                "damage": 3,
                 "recoilScale": 0.001
               },
               "width": 41.25,
